@@ -99,4 +99,4 @@ Homes homes = new Homes(this);
 homes.addHome("Dirt Shack", Bukkit.getPlayer("Billy"));
 ```
 
-Custom-Yaml-Api automatically saves your yml files when the server turns off. If you're interested in changing this, please read [this]()
+Custom-Yaml-Api automatically saves your yml files when the server turns off. If you're interested in changing this, please read [this](https://github.com/professional-tdi/Custom-Yaml-Api/wiki/(Optional)-Disabling-automatic-saving)
